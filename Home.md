@@ -5,28 +5,12 @@
 ### 사용한 오픈소스,모듈
 selenium , beautifulsoup4 , pandas , openpyxl
 ### 로그인
-driver = webdriver.Chrome('./chromedriver.exe')
-url = 'https://www.instagram.com'
-driver.get(url)
-time.sleep(5)
-
-email = 'ID'
-input_id = driver.find_elements(By.CSS_SELECTOR, 'input')[0]
-input_id.clear()
-input_id.send_keys(email)
+"insta ID" 와 "insta PW"에 각각 자신의 인스타그램 계정과 비밀번호를 입력한다.
 
 
-password = 'PW'
-input_pw = driver.find_elements(By.CSS_SELECTOR, 'input')[1]
-input_pw.clear()
-input_pw.send_keys(password)
-input_pw.submit()
+### get_content
+본문,태그,날짜,위치정보,좋아요를 수집함
 
-time.sleep(5)
-
-### 첫 게시물
-### 두번째 게시물
-### 본문
 ### 엑셀화
-
+수집한 데이터들을 DP으로 만들고 엑셀파일로 저장
 ## 웹사이트
